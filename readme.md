@@ -127,7 +127,7 @@ By completing these labs, the following skills were developed:
 ## 🚀 How to Run
 1. Clone the repository:
    ```bash
-   git clone https://github.com/<your-username>/<repo-name>.git
+   git clone https://github.com/prakritii-i/Business-Information-System_BIM
 
 2. Ensure Python and MSSQL are installed.
 
